@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Para mi Ricitos 💛 | 28 Meses</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<!-- ============ PANTALLA DE LOGIN (PRIMERO QUE APARECE) ============ -->
+<div id="loginScreen" class="login-container">
+    <div class="login-card">
+        <div class="envelope-icon">
+            <i class="fas fa-envelope"></i>
+        </div>
+        <h2>Para mi niña hermosa 💛</h2>
+        <div class="input-group">
+            <label><i class="fas fa-user"></i> Usuario</label>
+            <input type="text" id="username" autocomplete="off">
+        </div>
+        <div class="input-group">
+            <label><i class="fas fa-lock"></i> Contraseña</label>
+            <input type="password" id="password">
+        </div>
+        <button class="login-btn" id="loginBtn">Entrar <i class="fas fa-heart"></i></button>
+        <div id="errorMsg" class="error-msg"></div>
+    </div>
+</div>
+
+<!-- ============ PANTALLA DEL SOBRE (DESPUÉS DEL LOGIN) ============ -->
+<div id="envelopeScreen" class="envelope-container">
+    <div class="envelope-wrapper">
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <div class="envelope-heart">💌</div>
+            </div>
+        </div>
+        <button class="open-btn" id="openBtn">Abrir carta <i class="fas fa-arrow-right"></i></button>
+        <p class="envelope-subtitle">Toca el sobre o presiona "Abrir"</p>
+    </div>
+</div>
+
+<!-- ============ PÁGINA PRINCIPAL (DESPUÉS DE ABRIR EL SOBRE) ============ -->
+<div id="mainPage" class="main-container">
+    <button class="logout-corner" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</button>
+    
+    <div class="hero-section">
+        <h1 class="main-title">Para mi ricitos 💛</h1>
+        <div class="hero-image">
+            <!-- ⭐ CAMBIA AQUÍ LA RUTA DE TU FOTO PRINCIPAL ⭐ -->
+            <img src="./img/mireina.jpeg" alt="Nosotros" id="mainPhoto" class="gallery-img">
+        </div>
+        <h2 class="subtitle">Felices 28 meses mi amor ✨</h2>
+    </div>
+
+    <div class="content-section">
+        <div class="love-text-container">
+            <div class="love-text-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <!-- ⭐ CAMBIA AQUÍ TU TEXTO BONITO ⭐ -->
+                <p id="loveMessage">Hola mi niña hermosa, creías que me había olvidado de esta fecha tan especial;¿verdad 🤨🤨🤨?, pues como te parece que no, y por eso te hice este detallito...
+Mi Vida, muchas gracias por estos 28 meses, creeme que han sido los mejores 2 años de mi vida, desde que estoy contigo todo ha sido mejor y muy bonito, llegaste para darle esa luz que le faltaba a mi vida, todo contigo es mejor y mucho mas divertido y alegre, se que aveces tenemos nuestros problemas y hemos tenidos peleas muy feas, se que también hemos terminado, pero te quiero decir que independiente de todo eso, mi amor hacia a ti nunca ha cambiado y nunca va a cambiar, independientemente de todo eso, hemos sabido resolver las cosas y salir adelante, y eso me hace muy feliz, porque lo que menos quiero en mi vida es que esto termine y no volver a verte nunca mas, se que aveces me pongo muy maluco, grosero y serio, pero solo te pido que perdones todo eso de mi, son cosas que no controlo aveces, solo te pido que no piense que no te amo o alguna otra cosa asi, al contrario, yo te amo con todo mi ser y lo eres todo para mi.
+Se que nuestra vida va a cambiar de gran manera en un tiempo, pero se que vamos a poder salir adelante y hacerle frente a todo juntos, yo se que van a venir grandes cosas para nosotros para el futuro, solo debemos afrontar todo de la mejor manera.
+Ya para terminar mi Vida solo quiero que recuerdes que nunca te voy a dejar de amar y que siempre voy a estar para ti en todo lo que necesites, recuerda que desde el primer dia estuve dispuesto a estar contigo y asi va a seguir siendo para siempre.
+Te amo mucho mi princesa hermosa....</p>
+                <i class="fas fa-heart heart-icon"></i>
+            </div>
+        </div>
+
+        <!-- ⭐ GALERÍA DE FOTOS - 3 A CADA LADO + 1 CENTRAL (OPCIONAL) ⭐ -->
+        <!-- CAMBIA LAS RUTAS DE TUS FOTOS AQUÍ -->
+        <div class="photo-gallery">
+            
+            <!-- LADO IZQUIERDO (3 fotos verticales) -->
+            <div class="photo-item photo-left-1">
+                <img src="./img/cali.jpeg" alt="Momento especial 1" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="photo-item photo-left-2">
+                <img src="./img/chikitos.jpeg" alt="Momento especial 2" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="photo-item photo-left-3">
+                <img src="./img/cumpleaños.jpeg" alt="Momento especial 3" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            
+            <!-- LADO DERECHO (3 fotos verticales) -->
+            <div class="photo-item photo-right-1">
+                <img src="./img/Grado.jpeg" alt="Momento especial 4" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="photo-item photo-right-2">
+                <img src="./img/nevado.jpeg" alt="Momento especial 5" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="photo-item photo-right-3">
+                <!-- ⭐ CAMBIA ESTA RUTA POR TU SEXTA FOTO ⭐ -->
+                <img src="./img/cumplemio.jpeg" alt="Momento especial 6" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            
+            <!-- FOTO CENTRAL (decorativa, OPCIONAL - la puedes eliminar si no quieres) -->
+            <div class="photo-item photo-center">
+                <!-- ⭐ CAMBIA ESTA RUTA POR TU SÉPTIMA FOTO (OPCIONAL) ⭐ -->
+                <img src="./img/cumplemio.jpeg" alt="Centro decorativo" class="gallery-img">
+                <div class="photo-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>Hecho con todo mi amor para ti, mi niña 💛</p>
+    </footer>
+</div>
+
+<!-- Modal para ampliar fotos -->
+<div id="imageModal" class="modal-img">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg" src="" alt="ampliación">
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
